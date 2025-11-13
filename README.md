@@ -1,6 +1,7 @@
 # **Solana Copy trading Bot**
 
-Solana trading bot trading bot (Raydium & Pump.fun) which subscribe target wallet's trading activity and copy transactions on Solana Raydium & PumpFun. as target trader.
+A Solana bot that monitors a target wallet and mirrors its Raydium and Pump.fun trades in real time.
+Raydium & Pump.fun copy‑trading bot for Solana — subscribes to a trader’s on‑chain activity and replicates their transactions.
 
 1. ## Transaction
 - Target Wallet: GXAtmWucJEQxuL8PtpP13atoFi78eM6c9Cuw9fK9W4na
@@ -10,17 +11,17 @@ Solana trading bot trading bot (Raydium & Pump.fun) which subscribe target walle
 
 2. ## **Features**
 
-- ### Real-time WebSocket Streaming:
+## Real-Time WebSocket Streaming
 
-  Connects to Solana's blockchain through Helius geyser RPC WebSocket and listens for new transactions, specifically Tx that target wallet is singer
-- ### Filter Transactions:
+-Connects to Solana via Helius Geyser RPC WebSocket to monitor new transactions in real time, specifically those signed by the target wallet.
 
-  Filters transactions as soon as possible and fast.
-  maybe it takes about 0.3ms totally
+## Transaction Filtering
 
-- ### Make Copy transaction:
+-Instantly filters relevant transactions for efficiency and speed — typically completes in around 0.3ms.
 
-  Using pumpfun program id and raydium module you can make copy trasaction.
+## Copy Transaction Execution
+
+-Leverages Pump.fun program IDs and Raydium modules to replicate transactions from the target wallet automatically.
 
 
 ## Contact
