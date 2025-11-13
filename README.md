@@ -28,4 +28,3 @@ Raydium & Pump.fun copy‑trading bot for Solana — subscribes to a trader’s 
 
 Contact me for full trading services.😃
 
-[Telegram](https://t.me/idioRusty)
